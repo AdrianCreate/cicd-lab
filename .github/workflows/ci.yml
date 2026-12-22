@@ -32,4 +32,3 @@ jobs:
 
       - name: Verify application
         run: npm run verify
-```[cite: 1]
